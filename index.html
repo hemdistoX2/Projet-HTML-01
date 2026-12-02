@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Portfolio</title>
+</head>
+
+<body>
+
+    <header id="accueil">
+        <h1>Bienvenue sur mon portfolio</h1>
+        <p>Découvrez mon parcours, mes compétences et mes projets.</p>
+
+        <nav>
+            <ul>
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#apropos">À propos</a></li>
+                <li><a href="#travaux">Mes projets</a></li>
+                <li><a href="#cv">Mon CV</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="apropos">
+            <h2>À propos de moi</h2>
+
+            <article>
+                <h3>Qui suis-je ?</h3>
+                <p>
+                    Je suis élève en première année du Programme à Orientation
+                    Professionnelle (POP) au Groupe Scolaire International
+                    Les Nouvelles Générations (GSING).
+                    Je m'intéresse à l'informatique, à l'intelligence artificielle
+                    et à l'analyse des données.
+                </p>
+            </article>
+
+            <article>
+                <h3>Mes compétences</h3>
+                <ul>
+                    <li>Programmation en Python</li>
+                    <li>Analyse de données</li>
+                    <li>Développement web avec HTML et CSS</li>
+                    <li>Arduino et électronique</li>
+                    <li>Résolution de problèmes</li>
+                </ul>
+            </article>
+
+            <article>
+                <h3>Ma présentation vidéo</h3>
+                <video width="320" height="240" controls>
+                    <source src="presentation.mp4" type="video/mp4">
+                    Votre navigateur ne prend pas en charge la vidéo.
+                </video>
+            </article>
+
+            <article>
+                <h3>Mon audio</h3>
+                <audio controls>
+                    <source src="musique.mp3" type="audio/mpeg">
+                    Votre navigateur ne prend pas en charge le fichier audio.
+                </audio>
+            </article>
+        </section>
+
+        <section id="travaux">
+            <h2>Mes projets</h2>
+
+            <article>
+                <h3>Projet Health Care</h3>
+                <p>
+                    Création d'un site web consacré à la santé,
+                    avec des informations et des conseils utiles.
+                </p>
+            </article>
+
+            <article>
+                <h3>Projet DrySafe</h3>
+                <p>
+                    Création d'un système intelligent avec Arduino
+                    capable de détecter la pluie et de fermer
+                    automatiquement une ouverture.
+                </p>
+            </article>
+
+            <article>
+                <h3>Projets en Python</h3>
+                <p>
+                    Réalisation de petits programmes pour apprendre
+                    la programmation et résoudre différents problèmes.
+                </p>
+            </article>
+        </section>
+
+        <section id="cv">
+            <h2>Mon curriculum vitæ</h2>
+
+            <article>
+                <h3>Formation</h3>
+                <p>
+                    Première année du Programme à Orientation
+                    Professionnelle (POP) au GSING.
+                </p>
+            </article>
+
+            <article>
+                <h3>Langues</h3>
+                <table border="1">
+                    <tr>
+                        <th>Langue</th>
+                        <th>Niveau</th>
+                    </tr>
+                    <tr>
+                        <td>Arabe</td>
+                        <td>Langue maternelle</td>
+                    </tr>
+                    <tr>
+                        <td>Français</td>
+                        <td>Bon niveau</td>
+                    </tr>
+                    <tr>
+                        <td>Anglais</td>
+                        <td>Niveau intermédiaire</td>
+                    </tr>
+                    <tr>
+                        <td>Allemand</td>
+                        <td>Débutant</td>
+                    </tr>
+                    <tr>
+                        <td>Espagnol</td>
+                        <td>Débutant</td>
+                    </tr>
+                </table>
+            </article>
+
+            <article>
+                <h3>Mes objectifs</h3>
+                <ol>
+                    <li>Améliorer mes compétences en programmation.</li>
+                    <li>Développer mes connaissances en intelligence artificielle.</li>
+                    <li>Réaliser de nouveaux projets informatiques.</li>
+                    <li>Continuer mes études dans le domaine de la technologie.</li>
+                </ol>
+            </article>
+        </section>
+
+        <section id="contact">
+            <h2>Me contacter</h2>
+            <p>Vous pouvez utiliser le formulaire ci-dessous pour me contacter.</p>
+
+            <form>
+                <label for="nom">Nom complet :</label>
+                <input type="text" id="nom" name="nom" required>
+                <br><br>
+
+                <label for="email">Adresse e-mail :</label>
+                <input type="email" id="email" name="email" required>
+                <br><br>
+
+                <label for="sujet">Sujet :</label>
+                <select id="sujet" name="sujet">
+                    <option value="question">Question</option>
+                    <option value="projet">À propos d'un projet</option>
+                    <option value="autre">Autre</option>
+                </select>
+                <br><br>
+
+                <label for="message">Votre message :</label>
+                <br>
+                <textarea id="message" name="message" rows="5" cols="30"></textarea>
+                <br><br>
+
+                <button type="submit">Envoyer le message</button>
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p> Mon Portfolio</p>
+        <a href="#accueil">Retour en haut de la page</a>
+    </footer>
+
+</body>
+</html>
